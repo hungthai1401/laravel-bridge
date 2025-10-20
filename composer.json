@@ -95,7 +95,8 @@
                 "Spiral\\RoadRunnerLaravel\\Queue\\QueueServiceProvider",
                 "Spiral\\RoadRunnerLaravel\\Cache\\CacheServiceProvider",
                 "Spiral\\RoadRunnerLaravel\\Temporal\\TemporalServiceProvider",
-                "Spiral\\RoadRunnerLaravel\\Logging\\LoggerServiceProvider"
+                "Spiral\\RoadRunnerLaravel\\Logging\\LoggerServiceProvider",
+                "Spiral\\RoadRunnerLaravel\\Validation\\ValidationServiceProvider"
             ]
         }
     },
